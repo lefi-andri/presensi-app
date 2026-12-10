@@ -1,0 +1,25 @@
+.attendance-calendar {
+    --rdp-day-height: 48px;
+    --rdp-day_button-height: 46px;
+}
+
+.attendance-calendar .rdp-day_button {
+    position: relative;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.attendance-day-count {
+    min-width: 16px;
+    border-radius: 4px;
+    background: color-mix(in srgb, var(--primary) 12%, transparent);
+    color: var(--primary);
+    font-size: 9px;
+    font-weight: 600;
+    line-height: 12px;
+}
+
+.attendance-calendar .rdp-selected .attendance-day-count {
+    background: color-mix(in srgb, var(--primary-foreground) 20%, transparent);
+    color: var(--primary-foreground);
+}

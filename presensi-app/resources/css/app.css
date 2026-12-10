@@ -1,0 +1,26 @@
+@import './metronic/globals.css';
+
+@plugin '@tailwindcss/forms' {
+  strategy: 'class';
+}
+
+@source '../js/**/*.jsx';
+@source '../views/**/*.blade.php';
+
+@theme {
+  --font-sans: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --primary: var(--color-blue-600);
+  --primary-foreground: var(--color-white);
+}
+
+.dark {
+  --primary: var(--color-blue-500);
+  --primary-foreground: var(--color-white);
+}
+
+@layer base {
+  body { @apply bg-background text-foreground; }
+}
